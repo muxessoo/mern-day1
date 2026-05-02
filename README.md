@@ -1,0 +1,1 @@
+This is just a docs which i use to apply base logic for any mern app for example i can use to chech if my new project has .env and .gitignore file and also basic neccessity of full stack app.
